@@ -1,46 +1,61 @@
-# 🧠 Blog Viewer Assessment
+# 🧠 Nerdburg Assessment – Fullstack Blog Viewer & WordPress Plugin
 
-A fullstack blog viewer application built with **React (frontend)** and **Express.js (backend)**.
-The application allows users to **search, paginate, and explore blog posts** with a clean and responsive UI.
+This project is a solution to the Nerdburg technical assessment. It consists of:
+
+- **Section A (A2):** A **WordPress plugin** that adds a settings page, saves a company name, and displays it via shortcode
+- **Section B:** A fullstack blog viewer built with **React (frontend)** and **Express.js (backend)**
 
 ---
 
 ## 🚀 Features
 
-### Frontend (React + TailwindCSS)
+### 🔹 Frontend (React + TailwindCSS)
 
-* Functional components with React Hooks (`useState`, `useEffect`)
-* Debounced search input
-* Instant search on Enter key
-* Paginated blog listing
-* Featured post section
-* Responsive card-based UI
-* Loading, error, and empty states handling
+- Functional components using React Hooks
+- Debounced search functionality
+- Instant search on **Enter key**
+- Pagination with dynamic page updates
+- Featured post section
+- Responsive blog card UI
+- Loading, error, and empty states
+- Clean modern design
 
-### Backend (Node.js + Express)
+---
 
-* REST API endpoint: `/posts`
-* Pagination support (`page`, `limit`)
-* Search functionality (`search`)
-* Total post count returned
-* Clean routing and controller structure
-* In-memory mock data (no database required)
+### 🔹 Backend (Node.js + Express)
+
+- REST API endpoint: `/posts`
+- Pagination support (`page`, `limit`)
+- Search functionality (`search`)
+- Returns total posts and total pages
+- Structured controller and routes
+- Uses in-memory mock data (no database required)
+
+---
+
+### 🔹 WordPress Plugin (Section A2)
+
+- Adds a settings page in WordPress admin
+- Saves a single option (**company name**)
+- Displays saved value using shortcode:
+
+```text
+[company_name]
+```
 
 ---
 
 ## 🏗️ Project Structure
 
-```
-Blog/
-  backend/
-    controllers/
-    routes/
-    data/
-    server.js
-  frontend/
-    src/
-      components/
-      App.jsx
+```bash
+Nerdburg-assessment/
+  README.md
+  Blog/
+    backend/
+    frontend/
+  wordpress/
+    nerdburg-company-name/
+      nerdburg-company-name.php
 ```
 
 ---
@@ -50,8 +65,8 @@ Blog/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/Snofts/Nerdburg-assessment.git
+cd Nerdburg-assessment
 ```
 
 ---
@@ -66,8 +81,14 @@ npm run dev
 
 Server runs on:
 
-```
+```text
 http://localhost:5000
+```
+
+Test endpoint:
+
+```text
+http://localhost:5000/posts
 ```
 
 ---
@@ -82,31 +103,31 @@ npm run dev
 
 Frontend runs on:
 
-```
+```text
 http://localhost:3000
 ```
 
 ---
 
-## 🔗 API Endpoint
+## 🔗 API Usage
 
 ### GET `/posts`
 
 Supports query parameters:
 
-| Parameter | Description              |
-| --------- | ------------------------ |
-| page      | Page number              |
-| limit     | Number of posts per page |
-| search    | Search keyword           |
+| Parameter | Description    |
+| --------- | -------------- |
+| page      | Page number    |
+| limit     | Posts per page |
+| search    | Search keyword |
 
 ### Example:
 
-```
+```text
 http://localhost:5000/posts?page=1&limit=6&search=react
 ```
 
-### Response:
+### Sample Response:
 
 ```json
 {
@@ -121,34 +142,92 @@ http://localhost:5000/posts?page=1&limit=6&search=react
 
 ---
 
+## 🌐 WordPress Plugin Setup (Section A)
+
+### 📁 Plugin Location
+
+```text
+wordpress/nerdburg-company-name/
+```
+
+### 🔧 Installation Steps
+
+1. Copy the plugin folder:
+
+   ```
+   nerdburg-company-name
+   ```
+
+   into your WordPress directory:
+
+   ```text
+   wp-content/plugins/
+   ```
+
+2. Go to **WordPress Admin → Plugins**
+
+3. Activate **Nerdburg Company Name**
+
+---
+
+### ⚙️ Usage
+
+1. Navigate to:
+
+```text
+Settings → Company Name
+```
+
+2. Enter your company name and save
+
+3. Add the shortcode to any page or post:
+
+```text
+[company_name]
+```
+
+4. The saved company name will be displayed on the frontend
+
+---
+
 ## 🎯 Key Implementation Details
 
-* **Debounced search** prevents excessive API calls
-* **Manual search on Enter** triggers immediate fetch and clears input
-* **Pagination state** is synced with backend results
-* **Featured post** dynamically updates based on current page
-* **Error handling** ensures graceful UI feedback
+- **Debounced search** reduces unnecessary API calls
+- **Manual search (Enter key)** triggers immediate search and clears input
+- **Pagination state** is synced with backend data
+- **Featured post** dynamically updates per page
+- **Error handling** ensures smooth user experience
+- **WordPress Settings API** used for storing plugin data
+- **Secure output rendering** using sanitization and escaping
 
 ---
 
 ## 🧪 Notes
 
-* This project uses **mock data** stored in-memory for simplicity
-* No database or authentication is required
-* Images are loaded using placeholder services
+- Backend uses **mock data** (no database required)
+- Images are loaded using placeholder services
+- WordPress plugin is intentionally simple to match assessment requirements
 
 ---
 
 ## 📌 Assessment Coverage
 
-This project satisfies the requirements for:
+This project satisfies:
 
-* React frontend with hooks
-* Express backend API
-* Search and pagination
-* Clean code structure
-* User-friendly interface
-* Proper state and error handling
+### Section B
+
+- React frontend with hooks
+- Express backend API
+- Search and pagination
+- State management and UI updates
+- Clean and modular structure
+
+### Section A (A2)
+
+- WordPress plugin
+- Admin settings page
+- Option saving
+- Frontend shortcode output
 
 ---
 
