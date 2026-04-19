@@ -15,6 +15,7 @@ export function getPosts(req, res, next) {
         post.excerpt,
         post.category,
         post.author,
+        post.date,
         post.content.introduction,
         post.content.conclusion,
         ...post.content.sections.map((section) => section.heading),

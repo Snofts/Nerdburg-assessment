@@ -6,6 +6,8 @@ const posts = [
       "An introduction to React, its core ideas, and why developers use it to build modern user interfaces.",
     category: "Frontend",
     author: "Admin",
+    date: "2025-01-22",
+    image: "https://picsum.photos/id/1015/800/500",
     content: {
       introduction:
         "React is a JavaScript library used for building user interfaces. It is especially useful when creating interactive applications where the UI changes based on user actions or fetched data.",
@@ -34,6 +36,8 @@ const posts = [
       "A practical overview of Node.js and why it is commonly used for server-side JavaScript applications.",
     category: "Backend",
     author: "Admin",
+    date: "2025-02-22",
+    image: "https://picsum.photos/id/1005/800/500",
     content: {
       introduction:
         "Node.js allows developers to use JavaScript outside the browser, making it possible to build backend services, APIs, and command-line tools with the same language used on the frontend.",
@@ -62,6 +66,8 @@ const posts = [
       "Learn how Express simplifies backend routing, middleware handling, and API development.",
     category: "Backend",
     author: "Admin",
+    date: "2025-03-22",
+    image: "https://picsum.photos/id/1048/800/500",
     content: {
       introduction:
         "Express is a lightweight framework for Node.js that makes it easier to build web servers and APIs. It provides a clean way to define routes and organize backend logic.",
@@ -90,6 +96,8 @@ const posts = [
       "Pagination helps users navigate large datasets more easily and improves performance in data-driven applications.",
     category: "UX",
     author: "Admin",
+    date: "2025-04-22",
+    image: "https://picsum.photos/id/1035/800/500",
     content: {
       introduction:
         "When an application has many records, showing everything at once can overwhelm users and slow down the interface. Pagination helps divide content into smaller, more manageable sections.",
@@ -118,6 +126,8 @@ const posts = [
       "Debouncing helps reduce unnecessary API calls by waiting briefly before running a search request.",
     category: "Frontend",
     author: "Admin",
+    date: "2025-05-22",
+    image: "https://picsum.photos/id/1060/800/500",
     content: {
       introduction:
         "Search inputs often trigger network requests as users type. Without debouncing, this can create too many requests in a short amount of time.",
@@ -146,6 +156,8 @@ const posts = [
       "User interfaces should clearly communicate when data is loading and when something goes wrong.",
     category: "UX",
     author: "Admin",
+    date: "2025-06-22",
+    image: "https://picsum.photos/id/1025/800/500",
     content: {
       introduction:
         "A good application does more than show successful data. It also guides the user through waiting periods and explains failures clearly.",
@@ -174,6 +186,8 @@ const posts = [
       "Well-structured React components make projects easier to scale, test, and review.",
     category: "Frontend",
     author: "Admin",
+    date: "2025-07-22",
+    image: "https://picsum.photos/id/1074/800/500",
     content: {
       introduction:
         "As applications grow, component organization becomes increasingly important. A messy structure can make even simple updates difficult.",
@@ -202,6 +216,8 @@ const posts = [
       "Search allows users to find relevant content faster instead of manually browsing large collections.",
     category: "UX",
     author: "Admin",
+    date: "2025-08-22",
+    image: "https://picsum.photos/id/1084/800/500",
     content: {
       introduction:
         "In content-heavy applications, users often know what they want but do not want to browse many pages to find it. Search shortens the path to relevant information.",
@@ -230,6 +246,8 @@ const posts = [
       "Mock data helps candidates focus on logic, architecture, and user experience without database setup overhead.",
     category: "Development",
     author: "Admin",
+    date: "2025-09-22",
+    image: "https://picsum.photos/id/1050/800/500",
     content: {
       introduction:
         "Technical assessments often test problem solving and implementation clarity more than production infrastructure. In such cases, mock data is usually enough.",
@@ -258,6 +276,8 @@ const posts = [
       "A clear folder structure improves maintainability, onboarding, and reviewability in software projects.",
     category: "Development",
     author: "Admin",
+    date: "2025-10-22",
+    image: "https://picsum.photos/id/1039/800/500",
     content: {
       introduction:
         "Project structure is often one of the first things reviewers notice. A clean layout makes it easier to understand where logic lives and how the app is organized.",
@@ -286,6 +306,8 @@ const posts = [
       "Modern web applications rely on smooth communication between frontend interfaces and backend APIs.",
     category: "Fullstack",
     author: "Admin",
+    date: "2025-11-22",
+    image: "https://picsum.photos/id/1041/800/500",
     content: {
       introduction:
         "A fullstack application usually involves a frontend that collects input and displays data, and a backend that processes requests and returns responses.",
@@ -314,6 +336,8 @@ const posts = [
       "A blog viewer is a great mini project for demonstrating API integration, list rendering, and interface state handling.",
     category: "Fullstack",
     author: "Admin",
+    date: "2025-12-22",
+    image: "https://picsum.photos/id/1068/800/500",
     content: {
       introduction:
         "A blog viewer may look simple, but it is a strong technical assessment project because it touches several important frontend and backend concepts at once.",
